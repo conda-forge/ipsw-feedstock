@@ -1,6 +1,6 @@
 context:
   name: ipsw
-  version: "3.1.761"
+  version: "3.1.762"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/blacktop/ipsw/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2041d01093eddd6b7f593dfed11cc14cb8bd478ca173ed00303bc3884d7a1cf2
+  sha256: 293f3fa269e82e7bcd8f18ffc76c5b8ba30a0406e6dc9f76ceefedb0994e945d
 
 build:
   number: 0
